@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["JL9RFYG4B3.com.plumlantern.mise"],
+        "components": [
+          { "/": "/i/*", "comment": "Party invites" },
+          { "/": "/o/*", "comment": "Links that open something in Mise" }
+        ]
+      }
+    ]
+  }
+}
